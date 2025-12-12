@@ -1,0 +1,9 @@
+#Welcome to my project timer tracker app!
+#The core of this application involves a timer, a user interface to manage tasks
+#and a mechanism to store and retrieve time logs.
+
+#                ----- HOW TO START -----
+#Download the file folder onto your computer
+#Right click on the folder and open the command prompt or terminal
+#Please type in python main_app.py
+#And there you go! There will be a video explaining the process 
